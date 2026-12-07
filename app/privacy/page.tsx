@@ -26,10 +26,10 @@ export default function PrivacyPage() {
           whatever you tell us about your project.
         </li>
         <li>
-          <strong>Calls to Moe.</strong> Calls to {contact.phoneDisplay} are answered by Moe, an
-          AI receptionist, not a person. Moe records the details you give during the call (such
-          as your name, number, reason for calling and any booking) and may keep a transcript of
-          the conversation.
+          <strong>Moe.</strong> Some messages, and calls where a plan includes them, are handled
+          by Moe, an AI assistant, not a person. Moe records the details you give (such as your
+          name, number, what you need and any booking or quote) and may keep a copy of the
+          conversation.
         </li>
         <li>
           <strong>Site usage.</strong> Anonymous, aggregated visit statistics (pages viewed,
