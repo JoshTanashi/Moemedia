@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { contact, whatsappLink } from "@/data/contact";
 
-const NEEDS = ["Website", "Online store", "Moe AI receptionist", "App", "Branding", "Social media", "Not sure yet"];
+const NEEDS = ["Website", "Online store", "Moe AI assistant", "App", "Branding", "Social media", "Not sure yet"];
 const BUDGETS = ["Under R5k", "R5–10k", "R10–20k", "R20k+", "Monthly service"];
 const CHANNELS = ["Zoom", "Phone call", "WhatsApp"];
 
@@ -47,8 +47,11 @@ export function TalkForm() {
       <div className="talk-done" role="status">
         <p className="talk-done-title">Thanks {sentName}.</p>
         <p>
-          I&apos;ll be in touch within one working day. Want to talk sooner? Call{" "}
-          <a href={contact.tel}>{contact.phoneDisplay}</a> and Moe will pick up.
+          I&apos;ll be in touch within one working day. Want to talk sooner? WhatsApp{" "}
+          <a href={contact.whatsapp} target="_blank" rel="noreferrer noopener">
+            {contact.phoneDisplay}
+          </a>
+          .
         </p>
       </div>
     );

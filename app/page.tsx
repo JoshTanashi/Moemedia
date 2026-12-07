@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { work } from "@/data/work";
 import { contact } from "@/data/contact";
 import { MoeCallCard } from "./components/MoeCallCard";
@@ -10,21 +11,32 @@ import { TalkForm } from "./components/TalkForm";
 import { WorkTile } from "./components/WorkTile";
 
 const MOE_DOES = [
-  "Answers every call, including after hours",
-  "Captures name, number and reason, then sends it to you",
-  "Books calls and appointments into your calendar",
-  "Passes anything she shouldn't handle to a real person",
+  "Replies on WhatsApp and email, day or night",
+  "Sends quotes and follows them up",
+  "Books appointments into your calendar",
+  "Sends you a daily summary of everything done",
+  "Hands anything tricky to a real person",
+  "Answers your phone too, if you add calls",
 ];
 
 const STEPS = [
-  { title: "15-minute call", line: "Zoom or phone. You tell me what's not working." },
+  {
+    title: "15-minute call",
+    line: "Zoom or phone. You tell me what's not working.",
+    image: "/assets/steps/call.jpg",
+    alt: "A figure on a laptop video call in teal light",
+  },
   {
     title: "Free draft or demo",
     line: "A draft of your site, or Moe set up on your process with dummy data.",
+    image: "/assets/steps/draft.jpg",
+    alt: "A napkin sketch turning into floating app screens",
   },
   {
     title: "Build and launch",
     line: "Fixed quote, 50% deposit. Live in days for websites, weeks for apps and Moe.",
+    image: "/assets/steps/launch.jpg",
+    alt: "A phone launching a beam of teal light",
   },
 ];
 
@@ -34,36 +46,42 @@ export default function Home() {
       <section className="tile tile--hero tile--intro">
         <h1 className="tile-title">Websites, apps and AI that growing businesses run on.</h1>
         <p className="tile-sub">
-          Websites from R3,500. Moe, our AI receptionist, from R3,500/month.
+          Websites from R3,500. Moe automates your admin from R3,500/month.
         </p>
         <div className="tile-actions">
           <Pill href="#talk">Book a 15-min call</Pill>
-          <Pill href={contact.tel} variant="secondary">
-            Hear Moe: {contact.phoneDisplay}
+          <Pill href="#moe" variant="secondary">
+            See what Moe does
           </Pill>
         </div>
         <p className="tile-fine">South Africa · Zoom or phone · You deal with me directly</p>
+        <Image
+          src="/assets/hero-moe.jpg"
+          alt="A phone showing Moe's glowing orb with completed tasks floating around it"
+          width={1800}
+          height={1344}
+          loading="eager"
+          fetchPriority="high"
+          sizes="(min-width: 1068px) 900px, 100vw"
+          className="hero-img"
+        />
       </section>
 
       <section className="tile tile--moe" id="moe">
         <div className="moe-bridge moe-bridge--in" aria-hidden />
         <p className="tile-kicker tile-kicker--caps">Meet Moe</p>
-        <h2 className="tile-title">She answers our phone. She can answer yours.</h2>
+        <h2 className="tile-title">Moe runs the busywork. You run the business.</h2>
         <p className="tile-body">
-          Moe is the AI receptionist we built for MOE Media. She picks up, finds out who&apos;s
-          calling and why, answers the questions you&apos;ve approved, books meetings into your
-          diary and hands anything unusual to a person, day or night. Every Moe is set up around
-          your business, your prices and your rules.
+          Moe is the AI assistant we built for MOE Media. She replies to your WhatsApp and email,
+          sends quotes and follows them up, books appointments into your calendar and tells you
+          what got done, day or night. Every Moe is set up around your business, your prices and
+          your rules.
         </p>
-        <a href={contact.tel} className="moe-call">
-          Don&apos;t take our word for it. Call <strong>{contact.phoneDisplay}</strong> and talk
-          to her.
-        </a>
         <VideoButton
           src="/video/moe.mp4"
           poster="/video/moe-poster.jpg"
           label="Watch Moe in 53 seconds"
-          title="Moe, the AI receptionist"
+          title="Moe, the AI assistant"
         />
         <MoeCallCard />
         <MoeMode />
@@ -73,15 +91,15 @@ export default function Home() {
           ))}
         </ul>
         <p className="tile-honest">
-          Moe handles the routine. She doesn&apos;t replace your team; she stops calls from
+          Moe handles the routine. She doesn&apos;t replace your team; she stops enquiries from
           slipping through the cracks.
         </p>
         <ul className="chips chips--center">
           <li className="chip chip--static">
-            Calls + bookings <strong>from R3,500/month</strong>
+            Automation <strong>from R3,500/month</strong>
           </li>
           <li className="chip chip--static">
-            + WhatsApp &amp; email <strong>from R5,500/month</strong>
+            + Calls <strong>from R5,500/month</strong>
           </li>
         </ul>
         <div className="moe-bridge moe-bridge--out" aria-hidden />
@@ -111,6 +129,14 @@ export default function Home() {
         <ol className="steps">
           {STEPS.map((step, i) => (
             <li key={step.title} className="step">
+              <Image
+                src={step.image}
+                alt={step.alt}
+                width={800}
+                height={600}
+                sizes="(min-width: 1068px) 31vw, (min-width: 768px) 92vw, 92vw"
+                className="step-img"
+              />
               <span className="step-num">{i + 1}</span>
               <h3>{step.title}</h3>
               <p>{step.line}</p>
@@ -133,7 +159,6 @@ export default function Home() {
               WhatsApp {contact.phoneDisplay}
             </a>
             <a href={`mailto:${contact.email}`}>{contact.email}</a>
-            <a href={contact.tel}>Or call Moe: {contact.phoneDisplay}</a>
           </div>
         </div>
         <TalkForm />

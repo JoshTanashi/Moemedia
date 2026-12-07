@@ -12,9 +12,9 @@ const inter = Inter({
   subsets: ["latin", "latin-ext"],
 });
 
-const TITLE = "MOE Media | Websites, apps & AI receptionist, South Africa";
+const TITLE = "MOE Media | Websites, apps & AI automation, South Africa";
 const DESCRIPTION =
-  "Websites from R3,500, apps and custom software, and Moe, the AI receptionist that answers your calls from R3,500/month. South Africa.";
+  "Websites from R3,500, apps and custom software, and Moe, the AI assistant that runs your admin from R3,500/month. South Africa.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://moemedia.co.za"),
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,
-    description: "Websites, apps & Moe, the AI receptionist.",
+    description: "Websites, apps & Moe, the AI assistant that runs your admin.",
     siteName: "MOE Media",
     url: "https://moemedia.co.za",
     locale: "en_ZA",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: TITLE,
-    description: "Websites, apps & Moe, the AI receptionist.",
+    description: "Websites, apps & Moe, the AI assistant that runs your admin.",
   },
 };
 

@@ -30,17 +30,34 @@ export function MoeCallCard() {
         <div className="phone-hero">
           <Orb />
           <p className="phone-name">Moe</p>
-          <p className="phone-sub">On a call · 01:41</p>
+          <p className="phone-sub">Working · 12 done today</p>
         </div>
 
         <div className="phone-card">
           <div className="phone-row">
-            <span className="phone-row-icon" />
-            <span className="phone-row-text">
-              <b>New enquiry</b>
-              <small>Fri 09:39</small>
+            <span className="phone-row-icon phone-row-icon--glyph">
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round">
+                <path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" />
+              </svg>
             </span>
-            <span className="phone-tag">✓ Answered</span>
+            <span className="phone-row-text">
+              <b>WhatsApp</b>
+              <small>Quote sent · 09:12</small>
+            </span>
+            <span className="phone-tag">✓ Sent</span>
+          </div>
+          <div className="phone-row">
+            <span className="phone-row-icon phone-row-icon--glyph">
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round">
+                <rect x="2" y="3.5" width="12" height="9" rx="1.5" />
+                <path d="M2.5 4.5 8 8.5l5.5-4" />
+              </svg>
+            </span>
+            <span className="phone-row-text">
+              <b>Follow-up</b>
+              <small>Client replied · 09:30</small>
+            </span>
+            <span className="phone-tag">✓ Done</span>
           </div>
           <div className="phone-row phone-row--booked">
             <span className="phone-check">✓</span>

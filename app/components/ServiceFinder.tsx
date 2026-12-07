@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { useSearchParams } from "next/navigation";
+import { ICONS } from "@/data/icons";
 import { services, timings } from "@/data/services";
 import { contact, whatsappLink } from "@/data/contact";
 
@@ -87,6 +89,7 @@ export function ServiceFinder() {
                   className={`finder-option${serviceId === s.id ? " is-picked" : ""}`}
                   onClick={() => pickService(s.id)}
                 >
+                  <Image src={ICONS[s.icon]} alt="" width={32} height={32} className="finder-icon" />
                   {s.name}
                 </button>
               ))}

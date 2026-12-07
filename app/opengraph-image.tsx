@@ -6,7 +6,7 @@ export const size = {
 };
 
 export const contentType = "image/png";
-export const alt = "MOE Media: websites, apps & Moe, the AI receptionist";
+export const alt = "MOE Media: websites, apps & Moe, the AI assistant";
 
 const GRADIENT = "linear-gradient(115deg, #3ceb8b, #00cfa7, #00b6e6)";
 
@@ -43,10 +43,10 @@ export default function Image() {
               letterSpacing: "-0.03em",
             }}
           >
-            Websites, apps & Moe, the AI receptionist.
+            Websites, apps & Moe, the AI assistant.
           </div>
           <div style={{ display: "flex", fontSize: 34, color: "#6e6e73", marginTop: 28 }}>
-            Websites from R3,500 · Call 073 569 2335 to hear Moe
+            Websites from R3,500 · Moe runs your admin from R3,500/month
           </div>
         </div>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
